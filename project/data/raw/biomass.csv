@@ -1,0 +1,5 @@
+item,name,value,unit,accessed,url,note
+boiler_price,Валдай 15М 15 кВт,145000,RUB,2026-12-22,https://teplo-trend.ru/p204137578-kotly-pelletah-valdaj.html,"цена продавца, под заказ; паспорт не проверен"
+boiler_efficiency,Валдай 15М 15 кВт,90,%,2026-12-22,https://teplo-trend.ru/p204137578-kotly-pelletah-valdaj.html,"на пеллетах, по данным продавца"
+pellet_price,Юг-Пеллет (Краснодар),15000,RUB/т,2026-12-22,https://ug-pellet.ru/,"цена указана на период 01.12.25-31.12.25"
+pellet_heat_value,Юг-Пеллет,4600,ккал/кг,2026-12-22,https://ug-pellet.ru/,"по данным продавца"

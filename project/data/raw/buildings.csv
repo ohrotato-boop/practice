@@ -1,0 +1,13 @@
+city,type,floors,area_m2
+krasnodar,house,2,120
+krasnodar,mkd,12,9000
+krasnodar,kindergarten,2,2500
+krasnodar,school,3,15000
+sochi,house,2,200
+sochi,mkd,5,4000
+sochi,kindergarten,2,2500
+sochi,school,3,14000
+maykop,house,1,120
+maykop,mkd,5,3000
+maykop,kindergarten,2,1500
+maykop,school,2,6000

@@ -1,0 +1,25 @@
+﻿name,city,value,unit,source
+years,,15,лет,допущение
+rate_base,,0.1,доля,допущение
+rate_low,,0.05,доля,допущение
+rate_high,,0.15,доля,допущение
+install,,0.3,доля цены,допущение
+service,,0.02,доля цены в год,допущение
+service_pellet,,0.05,доля цены в год,допущение
+gas_connect,,200000,руб.,допущение
+gas_connect_big,,2000000,руб.,допущение
+well_w_per_m,,50,Вт/м,допущение
+gas_kwh_m3,,9.3,кВт·ч/м3,допущение
+collectors_per_10mwh,,4,шт.,допущение
+t_supply,,35,°C,допущение
+el_population,,8.31,руб./кВт·ч,"tariffs.csv, I диапазон с 01.10.2026"
+el_org,,15.68,руб./кВт·ч,"https://time2save.ru/tarify-na-elektroenergiu-dlya-srednih-predpriyatiy (12,84965 без НДС, ноябрь 2026, СН-2; с НДС 22%; для Адыгеи принят тот же)"
+gas_price,krasnodar,8.79,руб./м3,tariffs.csv
+gas_price,maykop,9.79521,руб./м3,tariffs.csv
+gas_price,sochi,10.25,руб./м3,tariffs.csv
+drill_price,krasnodar,1500,руб./м,"equipment_prices.csv, не подтверждено"
+drill_price,maykop,1700,руб./м,"equipment_prices.csv, не подтверждено"
+drill_price,sochi,3500,руб./м,"equipment_prices.csv, не подтверждено"
+t_calc,krasnodar,-15,°C,СП 131.13330.2020
+t_calc,maykop,-16,°C,СП 131.13330.2020
+t_calc,sochi,-3,°C,СП 131.13330.2020
